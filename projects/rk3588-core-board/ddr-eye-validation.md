@@ -1,6 +1,6 @@
 # DDR 信号完整性验证｜PHY 二维眼图
 
-[返回 RK3588 项目](README.md)
+[返回 RK3588 项目](README.md) · [香橙派 5 Plus 眼图实测对比（图表）](ddr-eye-orangepi5plus-comparison.md)
 
 ## 1. 测试概览
 

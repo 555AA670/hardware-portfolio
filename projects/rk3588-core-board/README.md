@@ -154,6 +154,14 @@ LPDDR4X 四通道完成初始化，启动日志报告总容量 **4 GB**，初始
 
 [完整测试报告、逐通道统计、两次日志、逐位数据及 DQ14 走线截图 →](ddr-eye-validation.md)
 
+### 与香橙派 5 Plus 的 DDR 眼图对比
+
+同日使用相同 Rockchip DDR PHY 固件（v1.24）和 4224 MT/s 速率测试了一块香橙派 5 Plus（8 GB、双 Rank），与自制板（4 GB、单 Rank）均为四通道 PASS。香橙派两个 Rank 中的最小读/写窗口为 143.34 / 179.17 ps，自制板分别为 128.72 / 166.58 ps；其整板平均读/写窗口分别比自制板大约 8.50% / 7.96%。Rank 分开比较，且不将差异直接归因于 PCB 或颗粒厂商。
+
+![自制板与香橙派 5 Plus 的逐 Rank 当前读写眼宽对比](images/ddr-eye-comparison-overview.png)
+
+[查看详细对比报告、逐通道柱状图、64 根 DQ 读写热图、时序裕量及原始日志 →](ddr-eye-orangepi5plus-comparison.md)
+
 ## 固件下载
 
 | 系统 | 版本 | 下载 |
