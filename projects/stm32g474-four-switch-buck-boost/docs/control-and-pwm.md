@@ -1,5 +1,7 @@
 # 控制链与PWM定义
 
+**2026-12-05更新：** 最新等压区混合模式的单变量交错偏置算法、死区/比较值和交接策略见 [混合模式设计](mixed-mode-20261205.md)。本页下方仍为历史双环v7。
+
 ## 同一份C源码
 
 固件工程直接链接[控制器](../CleanBuck36/Simulation/CurrentCascade/cascade_control.c)，仿真使用同一文件。C源码SHA256：

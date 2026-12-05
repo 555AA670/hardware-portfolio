@@ -1,0 +1,167 @@
+[
+  {
+    "case": "buck48-36-10ohm-v14",
+    "firmware": "SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI",
+    "date": "2026-12-05",
+    "duration_s": 210.239789,
+    "samples": 821,
+    "statistics_window_elapsed_s": [
+      5.186503,
+      210.195782
+    ],
+    "vin_median_v": 48.08,
+    "vout_min_v": 35.94,
+    "vout_median_v": 36.0,
+    "vout_max_v": 36.03,
+    "iin_median_ma": 2805.0,
+    "iout_median_ma": 3599.0,
+    "pin_median_est_w": 134.8644,
+    "pout_median_est_w": 129.564,
+    "efficiency_median_est_percent": 96.06983014049668,
+    "ntc_start_c": [
+      23.9,
+      25.0
+    ],
+    "ntc_last_c": [
+      31.3,
+      50.8
+    ],
+    "ntc_peak_c": [
+      31.3,
+      50.9
+    ],
+    "end_event": "TEST DONE fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI fault=0 OEN=000 startUsed=1"
+  },
+  {
+    "case": "boost30-36-10ohm",
+    "firmware": "SYNC-CLOSEDBOOST30V36-50K-v1",
+    "date": "2026-11-21",
+    "duration_s": 155.186497,
+    "samples": 601,
+    "statistics_window_elapsed_s": [
+      5.105611,
+      155.077008
+    ],
+    "vin_median_v": 29.77,
+    "vout_min_v": 35.86,
+    "vout_median_v": 36.01,
+    "vout_max_v": 36.11,
+    "iin_median_ma": 4594.0,
+    "iout_median_ma": 3613.0,
+    "pin_median_est_w": 136.76338,
+    "pout_median_est_w": 130.10413,
+    "efficiency_median_est_percent": 95.1308237629108,
+    "ntc_start_c": [
+      20.9,
+      21.5
+    ],
+    "ntc_last_c": [
+      45.8,
+      37.8
+    ],
+    "ntc_peak_c": [
+      46.2,
+      38.1
+    ],
+    "end_event": "TEST DONE fw=SYNC-CLOSEDBOOST30V36-50K-v1 fault=0 OEN=000 startUsed=1"
+  },
+  {
+    "case": "mixed16-20ohm-v2",
+    "firmware": "MIXED16V16-BIAS-20261205-v2-HEADROOM",
+    "date": "2026-12-05",
+    "duration_s": 69.617942,
+    "samples": 259,
+    "statistics_window_elapsed_s": [
+      5.076435,
+      69.57235
+    ],
+    "vin_median_v": 15.95,
+    "vout_min_v": 15.98,
+    "vout_median_v": 16.0,
+    "vout_max_v": 16.02,
+    "iin_median_ma": 875.0,
+    "iout_median_ma": 794.0,
+    "pin_median_est_w": 13.95625,
+    "pout_median_est_w": 12.688120000000001,
+    "efficiency_median_est_percent": 90.91353336318853,
+    "ntc_start_c": [
+      24.0,
+      23.8
+    ],
+    "ntc_last_c": [
+      25.0,
+      25.5
+    ],
+    "ntc_peak_c": [
+      25.0,
+      25.5
+    ],
+    "end_event": "TEST DONE fw=MIXED16V16-BIAS-20261205-v2-HEADROOM fault=0 OEN=000 startUsed=1"
+  },
+  {
+    "case": "mixed36-20ohm-v1",
+    "firmware": "MIXED36V36-BIAS-20261205-v1",
+    "date": "2026-12-05",
+    "duration_s": 254.508881,
+    "samples": 998,
+    "statistics_window_elapsed_s": [
+      5.241674,
+      254.508499
+    ],
+    "vin_median_v": 36.03,
+    "vout_min_v": 35.96,
+    "vout_median_v": 35.99,
+    "vout_max_v": 36.06,
+    "iin_median_ma": 1904.0,
+    "iout_median_ma": 1806.0,
+    "pin_median_est_w": 68.60112,
+    "pout_median_est_w": 64.99794,
+    "efficiency_median_est_percent": 94.74763677327718,
+    "ntc_start_c": [
+      23.5,
+      23.3
+    ],
+    "ntc_last_c": [
+      31.1,
+      34.1
+    ],
+    "ntc_peak_c": [
+      31.1,
+      34.1
+    ],
+    "end_event": "TEST DONE fw=MIXED36V36-BIAS-20261205-v1 fault=0 OEN=000 startUsed=1"
+  },
+  {
+    "case": "mixed36-10ohm-v1",
+    "firmware": "MIXED36V36-BIAS-10OHM-20261205-v1",
+    "date": "2026-12-05",
+    "duration_s": 104.511566,
+    "samples": 398,
+    "statistics_window_elapsed_s": [
+      5.247609,
+      104.511337
+    ],
+    "vin_median_v": 35.89,
+    "vout_min_v": 35.97,
+    "vout_median_v": 36.0,
+    "vout_max_v": 36.03,
+    "iin_median_ma": 3810.0,
+    "iout_median_ma": 3599.0,
+    "pin_median_est_w": 136.74089999999998,
+    "pout_median_est_w": 129.564,
+    "efficiency_median_est_percent": 94.77039637944807,
+    "ntc_start_c": [
+      25.5,
+      25.6
+    ],
+    "ntc_last_c": [
+      38.4,
+      52.6
+    ],
+    "ntc_peak_c": [
+      38.4,
+      52.6
+    ],
+    "end_event": "TEST DONE fw=MIXED36V36-BIAS-10OHM-20261205-v1 fault=1 OEN=000 startUsed=1"
+  }
+]

@@ -1,0 +1,5 @@
+Kp 5.0 Ki 0.02: 1296/1296 stable; worst pole radius 0.99948035; worst case L 22uH C 450uF R 9.8 Rser 0.080 ESR 0.005 Vg 30 Ts 1.00ms delay 0.
+Kp 10.0 Ki 0.20: 1296/1296 stable; worst pole radius 0.99530071; worst case L 22uH C 450uF R 9.8 Rser 0.080 ESR 0.005 Vg 30 Ts 1.00ms delay 0.
+Kp 12.0 Ki 0.40: 1296/1296 stable; worst pole radius 0.99081946; worst case L 22uH C 450uF R 9.8 Rser 0.080 ESR 0.005 Vg 30 Ts 1.00ms delay 0.
+Kp 15.0 Ki 0.60: 1296/1296 stable; worst pole radius 0.98687765; worst case L 22uH C 450uF R 9.8 Rser 0.080 ESR 0.005 Vg 30 Ts 1.00ms delay 0.
+Kp 12.0 Ki 0.80: 1296/1296 stable; worst pole radius 0.98060928; worst case L 22uH C 450uF R 9.8 Rser 0.080 ESR 0.005 Vg 30 Ts 1.00ms delay 0.

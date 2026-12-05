@@ -1,0 +1,4 @@
+8160 discrete duty/skew cases: PASS
+Q2 min commanded on-window: 1519 counts, 558.456 ns
+Q4 min commanded on-window: 1813 counts, 666.544 ns
+Q4-off to Q2-on minimum gap: 8516 counts, 3130.882 ns

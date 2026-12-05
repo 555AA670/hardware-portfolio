@@ -1,0 +1,27 @@
+[
+  {
+    "profile": "SyncClosedLoopBuck48V36",
+    "project_source_hashes_verified": 15,
+    "existing_driver_paths_checked": 18
+  },
+  {
+    "profile": "SyncClosedLoopBoost30V36",
+    "project_source_hashes_verified": 13,
+    "existing_driver_paths_checked": 18
+  },
+  {
+    "profile": "MixedMode16V16",
+    "project_source_hashes_verified": 12,
+    "existing_driver_paths_checked": 18
+  },
+  {
+    "profile": "MixedMode36V36",
+    "project_source_hashes_verified": 12,
+    "existing_driver_paths_checked": 18
+  },
+  {
+    "profile": "MixedMode36V36Heavy10ohm",
+    "project_source_hashes_verified": 12,
+    "existing_driver_paths_checked": 18
+  }
+]

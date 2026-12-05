@@ -1,8 +1,8 @@
 # STM32G474 四开关 Buck-Boost 数字电源
 
-基于 STM32G474 的四开关数字电源，使用 HRTIM 生成 200 kHz PWM，采用电压外环和平均输入电流内环控制。PCB 和元器件按 100 V 耐压、400 W 功率设计。配套 Windows 串口上位机，用于查看电压、电流、温度和运行状态。
+基于 STM32G474 的四开关数字电源，使用 HRTIM 驱动两座半桥。已从早期双环 Buck 验证推进到同步 Buck、同步 Boost 和等压区交错偏置调制。PCB 和元器件按 100 V 耐压、400 W 功率设计（设计目标，不代表已完成额定功率验证）。配套 Windows 串口上位机与 C / MATLAB 模型。
 
-目前完成 Buck 模式的 **48 V → 36 V、10 Ω 负载、约 130 W** 测试，效率 **93.2%**，运行 **66.35 秒**后触发温度保护。Boost 和模式自动切换尚未完成。
+**2026-12-05：Buck、Boost 与混合模式均已在独立固件下完成约130 W带载验证。** 等压混合模式已实现16 V→16 V、36 V→36 V闭环；跨模式自动、无扰切换与长期满功率热验证仍待完成。
 
 ![四开关电源实物与 Altium 3D 设计](images/board-and-3d-design.jpg)
 
@@ -14,19 +14,51 @@
 | 拓扑 | 非隔离四开关 Buck-Boost |
 | 设计耐压 | PCB 和元器件均为 100 V |
 | 设计功率 | 400 W |
-| 当前工作模式 | Buck，输入桥互补 PWM，输出桥关闭，经 Q3 体二极管传能 |
-| PWM | HRTIM，200 kHz |
+| 当前验证模式 | 独立同步 Buck、同步 Boost、交错偏置混合模式 |
+| PWM | HRTIM，Buck / 混合约150 kHz；Boost开关桥200 kHz、输入桥50 kHz刷新 |
 | 死区 | 120.588 ns |
-| 带载工况 | 输入 48 V，输出 36 V，10 Ω 负载 |
-| 带载效率 | 93.2% |
+| 带载工况 | 48→36 V、30→36 V、36→36 V，10 Ω；另有16→16 V及36→36 V／20 Ω |
+| 带载效率 | 约96.1% / 95.1% / 94.8%（各工况板载估算中位数） |
 | 功率级参数 | 电感 15 µH，输出电容名义约 901 µF |
-| 控制更新频率 | 电压外环 10 kHz，平均输入电流内环 50 kHz |
+| 控制环 | 历史v7双环；当前独立同步/混合模式为电压闭环与保护逻辑 |
 | 上位机 | C# / Windows Forms，串口 115200 |
-| 固件 | CLEANBUCK36-CASCADE-20261027-v7 |
+| 固件 | [2026-12-05 分工况源码及HEX](releases/20261205/README.md)；历史v7保留 |
 
-[控制设计](#控制设计) · [板级验证](#板级验证) · [算法仿真](#算法仿真) · [硬件设计](#硬件设计) · [源码与固件](#源码与固件) · [硬件踩坑记录](hardware-notes.md)
+[最新验证](#2026-12-05-最新验证) · [历史控制设计](#历史双环控制设计) · [板级验证](#板级验证) · [算法仿真](#算法仿真) · [硬件设计](#硬件设计) · [源码与固件](#源码与固件) · [硬件踩坑记录](hardware-notes.md)
 
-## 控制设计
+## 2026-12-05 最新验证
+
+以下为不同固定工况、独立固件的板级测试。功率及效率为串口板载电压/电流估算（启动后5 s至停止前样本的中位数），不作为经校准功率分析仪测得的绝对效率。
+
+| 模式 | 输入 → 输出 | 负载 | 输出功率 | 板载估算效率 | 单次运行与结束 |
+| --- | --- | ---: | ---: | ---: | --- |
+| 同步 Buck v14 | 48 → 36 V | 10 Ω | 129.56 W | 96.1% | 210.24 s，正常停止 |
+| 同步 Boost 50k | 30 → 36 V | 10 Ω | 130.10 W | 95.1% | 155.19 s，正常停止 |
+| 混合 v2 | 16 → 16 V | 20 Ω | 12.69 W | 90.9% | 69.62 s，正常停止 |
+| 混合 v1 | 36 → 36 V | 20 Ω | 65.00 W | 94.7% | 254.51 s，正常停止 |
+| 混合 v1 | 36 → 36 V | 10 Ω | 129.56 W | 94.8% | 104.51 s，温度保护 |
+
+![三个独立130W工况的电压、功率和温升](images/20261205/three-mode-validation.png)
+
+混合模式使用单标量控制两桥占空比，大部分周期由两高侧共同导通。两桥为150.04 kHz、120.59 ns死区，保持自举刷新；输入桥有效指令上限88%，升压桥低侧上限18%。16 V首版在限制下约15.75 V，扩展升压侧调节范围后实测16.00 V。
+
+### 输出纹波实测
+
+SIGLENT SDS1202X-C，CH2、1 GSa/s；全带宽与20 MHz限带分别记录。
+
+| 工况 | 全带宽 Vpp | 20 MHz Vpp |
+| --- | ---: | ---: |
+| 16→16 V / 20 Ω（初版欠压时） | 0.760～0.768 V | 106～108 mV |
+| 36→36 V / 20 Ω | 1.56～1.60 V | 232 mV |
+| 36→36 V / 10 Ω | 1.98～2.08 V | 332～336 mV |
+
+![36V等压模式130W输出纹波及尖峰放大](images/20261205/mixed36-10ohm.png)
+
+主要尖峰与150.04 kHz开关周期同步，36 V工况中主次尖峰间隔与Q4导通指令宽度一致；优先怀疑输出桥换流，尚未同步测得SW2验证。10 Ω持续运行输入桥温升较明显，温度保护未取消。
+
+[三模式实测详情与原始数据](docs/three-mode-validation-20261205.md) · [混合调制设计与仿真](docs/mixed-mode-20261205.md) · [分工况源码与已校验HEX](releases/20261205/README.md)
+
+## 历史双环控制设计
 
 ### 双环控制
 
@@ -44,7 +76,7 @@ v7 中 Q1/Q2 由 HRTIM 输出互补 PWM，Q3/Q4 保持关闭。系统上电停�
 
 ## 板级验证
 
-### 48 V → 36 V 带载测试
+### 2026-10-27 双环 v7：48 V → 36 V 带载测试
 
 10 Ω 负载下，输出保持在 36 V 附近，输出电流约 3.6 A。运行 66.35 秒后触发 code1 温度保护，四路门极输出关闭。
 
@@ -111,14 +143,16 @@ MATLAB 用于线性模型和参数设计，C 仿真使用固件中的控制算�
 | 资料 | 入口 |
 | --- | --- |
 | Altium 原理图与 PCB | [FSW 硬件工程](hardware/fsw-altium-20261028.zip?raw=true) |
-| MCU 固件与 Keil 工程 | [FirmwareCascade](CleanBuck36/FirmwareCascade) |
+| MCU 固件与 Keil 工程（近期独立工况） | [同步Buck](SyncClosedLoopBuck48V36)、[同步Boost](SyncClosedLoopBoost30V36)、[等压混合16V](MixedMode16V16)、[等压混合36V/20Ω](MixedMode36V36)、[36V/10Ω](MixedMode36V36Heavy10ohm) |
+| 历史双环 MCU 固件与 Keil 工程 | [FirmwareCascade](CleanBuck36/FirmwareCascade) |
 | 串口上位机 | [Monitor](CleanBuck36/FirmwareCascade/Monitor) |
-| 已烧录 v7 固件 | [CLEANBUCK36_BENCH.hex](releases/v7/CLEANBUCK36_BENCH.hex) |
+| 近期已校验固件 | [2026-12-05 HEX与校验清单](releases/20261205/README.md) |
+| 历史已烧录 v7 固件 | [CLEANBUCK36_BENCH.hex](releases/v7/CLEANBUCK36_BENCH.hex) |
 | C / MATLAB 仿真 | [Simulation](CleanBuck36/Simulation) |
 | 构建与使用 | [使用说明](docs/build-and-run.md) |
 | 文件校验 | [SHA256SUMS.txt](SHA256SUMS.txt) |
 
-[下载完整资料包](https://github.com/555AA670/hardware-portfolio/raw/refs/heads/main/projects/stm32g474-four-switch-buck-boost/releases/stm32g474-four-switch-20261028.zip)
+[下载2026-10-28历史完整资料包](https://github.com/555AA670/hardware-portfolio/raw/refs/heads/main/projects/stm32g474-four-switch-buck-boost/releases/stm32g474-four-switch-20261028.zip)
 
 硬件工程包含 PCB、5 张原理图及元件库，使用 Altium Designer 打开 FSBB.PrjPcb。
 

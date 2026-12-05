@@ -1,0 +1,4 @@
+240003 float32 duty/phase samples pass
+Q1 max: 0.8799999952316284 Q2 min window: 558.4558823529411 ns
+Q4 range: 666.5441176470588 1199.6323529411764 ns
+Worst gap Q4 off -> Q2 on: 2931.617647058824 ns

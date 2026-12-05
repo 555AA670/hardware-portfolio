@@ -1,0 +1,106 @@
+--- a/Core/Inc/bench_config.h
++++ b/Core/Inc/bench_config.h
+@@ -1,6 +1,6 @@
+ #ifndef MIXED_BENCH_CONFIG_H
+ #define MIXED_BENCH_CONFIG_H
+-#define BENCH_FW_ID "MIXED36V36-BIAS-10OHM-20261205-v1"
++#define BENCH_FW_ID "MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN"
+ #define OL_CLOCK_HZ 170000000U
+ #define BUCK_TICKS_PER_CPU_CYCLE 16U
+ #define BUCK_TIMER_HZ (OL_CLOCK_HZ*BUCK_TICKS_PER_CPU_CYCLE)
+@@ -19,6 +19,7 @@
+ #define BENCH_TARGET_MV 36000U
+ #define BENCH_VIN_MIN_MV 35500U
+ #define BENCH_VIN_MAX_MV 36500U
++#define BENCH_RUN_VIN_MIN_MV 34500U /* Allow modest loaded terminal droop; immediate UV trip retained. */
+ #define BENCH_OVP_MV 39000U
+ #define BENCH_OCP_MA 5500U /* Sampled input current; PSU limit stays 5A. */
+ #define BENCH_NTC_MIN 100U
+--- a/Core/Src/main.c
++++ b/Core/Src/main.c
+@@ -20,7 +20,7 @@
+ static volatile uint32_t trace_dump,trace_read,trace_count;
+ typedef struct {uint32_t cycles;uint16_t vin,vout,iin,iout,b,a,stage;} Trace;
+ static volatile Trace trace[1024];
+-static uint16_t vin_min_raw,vin_max_raw,ov_raw,oc_raw,start_vo_raw,start_ii_raw;
++static uint16_t vin_min_raw,vin_max_raw,vin_run_min_raw,ov_raw,oc_raw,start_vo_raw,start_ii_raw;
+ static uint16_t sync_start_raw,sync_hold_raw,sync_drop_raw,async_ov_raw,io_arm_raw,io_drop_raw,io_max_raw;
+ static uint16_t display_raw[4];
+ static DisplayFilter filters[4];
+@@ -110,7 +110,7 @@
+  trace[n].stage=(uint16_t)cb_stage;++trace_count;
+  if(cb_raw[1]>=ov_raw){Stop(F_OV);return;}
+  if(cb_raw[2]>=oc_raw){Stop(F_OC);return;}
+- if(cb_raw[0]<vin_min_raw||cb_raw[0]>vin_max_raw){Stop(F_VIN);return;}
++ if(cb_raw[0]<vin_run_min_raw||cb_raw[0]>vin_max_raw){Stop(F_VIN);return;}
+  if(cb_raw[3]>io_max_raw ||
+     (cb_sync&&(cb_raw[3]<io_drop_raw||cb_raw[1]<sync_drop_raw)) ||
+     (!cb_sync&&cb_raw[1]>=async_ov_raw&&cb_raw[3]<io_drop_raw)){Stop(F_LOAD);return;}
+@@ -215,6 +215,7 @@
+  HAL_NVIC_SetPriority(HRTIM1_TIMB_IRQn,0U,0U);HAL_NVIC_SetPriority(ADC1_2_IRQn,1U,0U);
+  HAL_NVIC_SetPriority(USART1_IRQn,2U,0U);HAL_NVIC_SetPriority(SysTick_IRQn,3U,0U);
+  vin_min_raw=RawVoltage(BENCH_VIN_MIN_MV);vin_max_raw=RawVoltage(BENCH_VIN_MAX_MV);
++ vin_run_min_raw=RawVoltage(BENCH_RUN_VIN_MIN_MV);
+  ov_raw=RawVoltage(BENCH_OVP_MV);oc_raw=RawCurrent(BENCH_OCP_MA);
+  start_vo_raw=RawVoltage(1500U);start_ii_raw=RawCurrent(200U);
+  sync_start_raw=RawVoltage(33600U);sync_hold_raw=RawVoltage(33450U);
+@@ -223,7 +224,7 @@
+  for(uint32_t k=0;k<2U;k++){cb_ntc[k]=Board_ReadNtc(k);ntc_time[k]=HAL_GetTick();display_raw[k+2U]=FilterDisplay(&filters[k+2U],cb_ntc[k]);}
+  main_last=DWT->CYCCNT;Board_StartSampling();
+  if(HAL_UART_Receive_IT(&ol_uart,&rx,1U)!=HAL_OK)Board_FatalOff();
+- Log("TEST fw=%s BOOT OFF; HUMAN START; 36V36V MIXED; 10ohm only; both150kHz DT120ns OVP39V OCP5.5A\r\n",BENCH_FW_ID);
++ Log("TEST fw=%s BOOT OFF; HUMAN START; 36V36V MIXED; 10ohm only; both150kHz DT120ns VinStart35.5-36.5V VinRun34.5-36.5V OVP39V OCP5.5A\r\n",BENCH_FW_ID);
+  for(;;){
+   uint32_t ms=HAL_GetTick();main_last=DWT->CYCCNT;
+   if((int32_t)(ms-next_ctrl)>=0){
+--- a/Monitor/Program.cs
++++ b/Monitor/Program.cs
+@@ -86,7 +86,7 @@
+ 
+     public MonitorForm(int apiPort = 18765)
+     {
+-        Text = "G474 36V→36V 混合偏置闭环 v1 150kHz 10Ω — 本人启动";
++        Text = "G474 36V→36V 混合偏置闭环 v2 150kHz 10Ω — 本人启动";
+         StartPosition = FormStartPosition.CenterScreen;
+         MinimumSize = new Size(980, 680);
+         Size = new Size(1180, 800);
+@@ -302,8 +302,8 @@
+         {
+             if (!CanManualStart(out string reason)) { SetEvent(reason, true); return; }
+             if (MessageBox.Show(this,
+-                "确认36V输入（35.5～36.5V）、10Ω负载（约129.6W）及电源限流5A。不得空载首测。\n两桥150kHz、120.59ns，Q1最高88%、Q4最高18%。先二极管启动，随后负载资格确认后进入偏置同步。OVP39V，输入采样过流5.5A。本人确认后才发送一次START。",
+-                "36V→36V 偏置混合模式 v1", MessageBoxButtons.YesNo, MessageBoxIcon.Warning,
++                "确认36V输入（35.5～36.5V）、10Ω负载（约129.6W）及电源限流5A。不得空载首测。\n两桥150kHz、120.59ns，Q1最高88%、Q4最高18%。先二极管启动，随后负载资格确认后进入偏置同步。OVP39V，输入采样过流5.5A，运行输入欠压34.5V。本人确认后才发送一次START。",
++                "36V→36V 偏置混合模式 v2", MessageBoxButtons.YesNo, MessageBoxIcon.Warning,
+                 MessageBoxDefaultButton.Button2) != DialogResult.Yes) return;
+             // Recheck freshness and fault status after the human confirmation.
+             if (!CanManualStart(out reason)) { SetEvent(reason, true); return; }
+--- a/Monitor/ManualStartPolicy.cs
++++ b/Monitor/ManualStartPolicy.cs
+@@ -9,7 +9,7 @@
+ 
+ internal static class ManualStartPolicy
+ {
+-    public const string FirmwareId = "MIXED36V36-BIAS-10OHM-20261205-v1";
++    public const string FirmwareId = "MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN";
+ 
+     public static bool CanStart(ManualStartState state, out string reason)
+     {
+@@ -18,7 +18,7 @@
+             { Connected: false } => "请先连接串口。",
+             { Durable: false } => "日志不可写，不能启动。",
+             { Fresh: false } => "等待新的设备状态和测量值。",
+-            { CorrectFirmware: false } => "请先烧录匹配的36V→36V 偏置混合模式 v1 固件。",
++            { CorrectFirmware: false } => "请先烧录匹配的36V→36V 偏置混合模式 v2 固件。",
+             { EmergencyRequested: true } => "急停已锁存；检查硬件并复位MCU后再试。",
+             { DeviceFault: true } => "MCU故障锁存；检查硬件并复位MCU后再试。",
+             { DeviceRunning: true } => "设备正在运行。",
+@@ -29,7 +29,7 @@
+             _ when state.Iin is not (>= 0F and < 200F) => "待机输入电流异常，不能启动。",
+             _ when state.Ntc0 is not (>= -20F and < 45F) ||
+                    state.Ntc1 is not (>= -20F and < 45F) => "温度未确认或不适合开始首测。",
+-            _ => "就绪：36V→36V 偏置混合模式 v1，仅限10Ω带载试验。请本人启动。"
++            _ => "就绪：36V→36V 偏置混合模式 v2，仅限10Ω带载试验。请本人启动。"
+         };
+         return reason.StartsWith("就绪：", System.StringComparison.Ordinal);
+     }

@@ -1,0 +1,123 @@
+{
+  "original": {
+    "C2:CPL?": "C2:CPL A1M",
+    "C2:VDIV?": "C2:VDIV 2.84E+00V",
+    "C2:OFST?": "C2:OFST -1.48E+00V",
+    "TDIV?": "TDIV 5.00E-09S",
+    "TRMD?": "TRMD AUTO",
+    "WFSU?": "WFSU SP,0,NP,0,FP,0",
+    "C2:TRLV?": "C2:TRLV 2.60E+00V",
+    "BWL?": "BWL C1,ON,C2,OFF"
+  },
+  "frames": [
+    {
+      "settings": {
+        "C2:CPL?": "C2:CPL D1M",
+        "C2:VDIV?": "C2:VDIV 5.00E+00V",
+        "C2:OFST?": "C2:OFST 0.00E+00V",
+        "TDIV?": "TDIV 5.00E-07S",
+        "SARA?": "SARA 1.00E+09Sa/s",
+        "BWL?": "BWL C1,ON,C2,OFF"
+      },
+      "points": 7000,
+      "min_v": -1.8,
+      "max_v": 13.0,
+      "p15": 0.0,
+      "p85": 12.8,
+      "scopeMin": "C2:PAVA MIN,-1.800000E+00V",
+      "scopeMax": "C2:PAVA MAX,1.300000E+01V",
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI manualStart=1 ready=0 ctrl=1 sync=0 load=1 Vfb=35988mV duty=71.3% cmp=13253 OEN=00C light=0",
+        "telemetry": {
+          "vinV": 48.16,
+          "voutV": 35.98,
+          "iinMa": 1426,
+          "ioutMa": 1799,
+          "inputPowerW": 68.67787904271393,
+          "outputPowerW": 64.63352771803993,
+          "efficiencyPercent": 94.11112954994049,
+          "efficiencyValid": true,
+          "ntc0C": 41.4,
+          "ntc1C": 31.6,
+          "ntcDeltaC": 9.800001
+        }
+      }
+    },
+    {
+      "settings": {
+        "C2:CPL?": "C2:CPL D1M",
+        "C2:VDIV?": "C2:VDIV 5.00E+00V",
+        "C2:OFST?": "C2:OFST 0.00E+00V",
+        "TDIV?": "TDIV 5.00E-07S",
+        "SARA?": "SARA 1.00E+09Sa/s",
+        "BWL?": "BWL C1,ON,C2,OFF"
+      },
+      "points": 7000,
+      "min_v": -1.8,
+      "max_v": 13.0,
+      "p15": 0.0,
+      "p85": 12.8,
+      "scopeMin": "C2:PAVA MIN,-1.800000E+00V",
+      "scopeMax": "C2:PAVA MAX,1.300000E+01V",
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI manualStart=1 ready=0 ctrl=1 sync=0 load=1 Vfb=35988mV duty=71.3% cmp=13253 OEN=00C light=0",
+        "telemetry": {
+          "vinV": 48.16,
+          "voutV": 35.98,
+          "iinMa": 1426,
+          "ioutMa": 1791,
+          "inputPowerW": 68.67753519065307,
+          "outputPowerW": 64.594858010461,
+          "efficiencyPercent": 94.05529454594094,
+          "efficiencyValid": true,
+          "ntc0C": 41.4,
+          "ntc1C": 31.6,
+          "ntcDeltaC": 9.800001
+        }
+      }
+    },
+    {
+      "settings": {
+        "C2:CPL?": "C2:CPL D1M",
+        "C2:VDIV?": "C2:VDIV 5.00E+00V",
+        "C2:OFST?": "C2:OFST 0.00E+00V",
+        "TDIV?": "TDIV 5.00E-07S",
+        "SARA?": "SARA 1.00E+09Sa/s",
+        "BWL?": "BWL C1,ON,C2,OFF"
+      },
+      "points": 7000,
+      "min_v": -1.8,
+      "max_v": 13.0,
+      "p15": 0.0,
+      "p85": 12.8,
+      "scopeMin": "C2:PAVA MIN,-1.800000E+00V",
+      "scopeMax": "C2:PAVA MAX,1.300000E+01V",
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI manualStart=1 ready=0 ctrl=1 sync=0 load=1 Vfb=35988mV duty=71.3% cmp=13253 OEN=00C light=0",
+        "telemetry": {
+          "vinV": 48.16,
+          "voutV": 35.98,
+          "iinMa": 1426,
+          "ioutMa": 1791,
+          "inputPowerW": 68.67753519065307,
+          "outputPowerW": 64.594858010461,
+          "efficiencyPercent": 94.05529454594094,
+          "efficiencyValid": true,
+          "ntc0C": 41.4,
+          "ntc1C": 31.6,
+          "ntcDeltaC": 9.800001
+        }
+      }
+    }
+  ],
+  "restored": {
+    "C2:CPL?": "C2:CPL A1M",
+    "C2:VDIV?": "C2:VDIV 2.84E+00V",
+    "C2:OFST?": "C2:OFST -1.48E+00V",
+    "TDIV?": "TDIV 5.00E-09S",
+    "TRMD?": "TRMD AUTO",
+    "WFSU?": "WFSU SP,0,NP,0,FP,0",
+    "C2:TRLV?": "C2:TRLV 2.60E+00V",
+    "BWL?": "BWL C1,ON,C2,OFF"
+  }
+}

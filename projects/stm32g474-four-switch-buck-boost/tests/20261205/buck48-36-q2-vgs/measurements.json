@@ -1,0 +1,369 @@
+{
+  "original": {
+    "C2:CPL?": "C2:CPL A1M",
+    "C2:VDIV?": "C2:VDIV 2.84E+00V",
+    "C2:OFST?": "C2:OFST -1.48E+00V",
+    "TDIV?": "TDIV 5.00E-08S",
+    "TRMD?": "TRMD AUTO",
+    "WFSU?": "WFSU SP,0,NP,0,FP,0",
+    "C2:TRLV?": "C2:TRLV 2.60E+00V",
+    "BWL?": "BWL C1,ON,C2,OFF",
+    "C2:ATTN?": "C2:ATTN 10"
+  },
+  "baseline": {
+    "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI manualStart=1 ready=0 ctrl=1 sync=0 load=1 Vfb=36037mV duty=72.1% cmp=13398 OEN=00C light=0",
+    "telemetry": {
+      "vinV": 48.16,
+      "voutV": 36.03,
+      "iinMa": 1426,
+      "ioutMa": 1799,
+      "inputPowerW": 68.84769108950468,
+      "outputPowerW": 64.83106598293732,
+      "efficiencyPercent": 94.16592620172898,
+      "efficiencyValid": true,
+      "ntc0C": 40.4,
+      "ntc1C": 32,
+      "ntcDeltaC": 8.400002
+    },
+    "hrtim": "BUCK TIMING idlePhaseOK=1 entryMax=3776 publishMax=6912 publishDeadline=16080 faultEntry=0 faultElapsed=0 faultHandoff=0"
+  },
+  "frames": [
+    {
+      "points": 14000,
+      "sample_rate": 1000000000.0,
+      "duration_s": 1.4e-05,
+      "vdiv_v": 2.48,
+      "offset_v": -6.0,
+      "min_v": -1.7375999999999996,
+      "max_v": 13.1424,
+      "pp_v": 14.879999999999999,
+      "low_plateau_v": 0.047999999999999154,
+      "high_plateau_v": 12.943999999999999,
+      "overshoot_v": 0.19840000000000124,
+      "undershoot_v": 1.7855999999999987,
+      "min_code": -78,
+      "max_code": 72,
+      "rise50_times_s": [
+        3.56e-07,
+        7.0205e-06,
+        1.36855e-05
+      ],
+      "fall50_times_s": [
+        1.9256666666666666e-06,
+        8.5904e-06
+      ],
+      "period_s": [
+        6.6645e-06,
+        6.665e-06
+      ],
+      "high_width_s": [
+        1.5696666666666668e-06,
+        1.5698999999999996e-06
+      ],
+      "rise10_90_s": [
+        1.75e-07,
+        1.755e-07,
+        1.775e-07
+      ],
+      "fall90_10_s": [
+        1.7666666666666742e-08,
+        1.7974358974357528e-08
+      ],
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI manualStart=1 ready=0 ctrl=1 sync=0 load=1 Vfb=36037mV duty=71.9% cmp=13362 OEN=00C light=0",
+        "telemetry": {
+          "vinV": 48.16,
+          "voutV": 36.03,
+          "iinMa": 1435,
+          "ioutMa": 1799,
+          "inputPowerW": 69.04604106776554,
+          "outputPowerW": 64.85264969938775,
+          "efficiencyPercent": 93.92667370419954,
+          "efficiencyValid": true,
+          "ntc0C": 40.5,
+          "ntc1C": 32,
+          "ntcDeltaC": 8.5
+        },
+        "hrtim": "BUCK TIMING idlePhaseOK=1 entryMax=3776 publishMax=6912 publishDeadline=16080 faultEntry=0 faultElapsed=0 faultHandoff=0"
+      }
+    },
+    {
+      "points": 14000,
+      "sample_rate": 1000000000.0,
+      "duration_s": 1.4e-05,
+      "vdiv_v": 2.48,
+      "offset_v": -6.0,
+      "min_v": -3.4239999999999995,
+      "max_v": 11.2576,
+      "pp_v": 14.6816,
+      "low_plateau_v": -1.936,
+      "high_plateau_v": 11.0592,
+      "overshoot_v": 0.19839999999999947,
+      "undershoot_v": 1.4879999999999995,
+      "min_code": -95,
+      "max_code": 53,
+      "rise50_times_s": [
+        3.295e-07,
+        6.9955e-06,
+        1.365875e-05
+      ],
+      "fall50_times_s": [
+        1.90325e-06,
+        8.5681e-06
+      ],
+      "period_s": [
+        6.666e-06,
+        6.66325e-06
+      ],
+      "high_width_s": [
+        1.57375e-06,
+        1.5726000000000004e-06
+      ],
+      "rise10_90_s": [
+        1.6585000000000002e-07,
+        1.6986666666666588e-07,
+        1.681999999999989e-07
+      ],
+      "fall90_10_s": [
+        1.821499999999992e-08,
+        1.8069999999999708e-08
+      ],
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI manualStart=1 ready=0 ctrl=1 sync=0 load=1 Vfb=36037mV duty=71.9% cmp=13362 OEN=00C light=0",
+        "telemetry": {
+          "vinV": 48.16,
+          "voutV": 36.03,
+          "iinMa": 1435,
+          "ioutMa": 1799,
+          "inputPowerW": 69.04604106776554,
+          "outputPowerW": 64.85264969938775,
+          "efficiencyPercent": 93.92667370419954,
+          "efficiencyValid": true,
+          "ntc0C": 40.5,
+          "ntc1C": 32,
+          "ntcDeltaC": 8.5
+        },
+        "hrtim": "BUCK TIMING idlePhaseOK=1 entryMax=3776 publishMax=6912 publishDeadline=16080 faultEntry=0 faultElapsed=0 faultHandoff=0"
+      }
+    },
+    {
+      "points": 14000,
+      "sample_rate": 1000000000.0,
+      "duration_s": 1.4e-05,
+      "vdiv_v": 2.48,
+      "offset_v": -6.0,
+      "min_v": -1.7375999999999996,
+      "max_v": 13.1424,
+      "pp_v": 14.879999999999999,
+      "low_plateau_v": -0.05119999999999969,
+      "high_plateau_v": 12.943999999999999,
+      "overshoot_v": 0.19840000000000124,
+      "undershoot_v": 1.6864,
+      "min_code": -78,
+      "max_code": 72,
+      "rise50_times_s": [
+        3.5375e-07,
+        7.01875e-06,
+        1.368275e-05
+      ],
+      "fall50_times_s": [
+        1.92425e-06,
+        8.589357142857143e-06
+      ],
+      "period_s": [
+        6.665e-06,
+        6.664e-06
+      ],
+      "high_width_s": [
+        1.5705e-06,
+        1.570607142857143e-06
+      ],
+      "rise10_90_s": [
+        1.6935000000000002e-07,
+        1.6734999999999944e-07,
+        1.7335000000000037e-07
+      ],
+      "fall90_10_s": [
+        1.813846153846157e-08,
+        1.8340476190476693e-08
+      ],
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI manualStart=1 ready=0 ctrl=1 sync=0 load=1 Vfb=36037mV duty=71.9% cmp=13362 OEN=00C light=0",
+        "telemetry": {
+          "vinV": 48.16,
+          "voutV": 36.03,
+          "iinMa": 1435,
+          "ioutMa": 1799,
+          "inputPowerW": 69.04604106776554,
+          "outputPowerW": 64.85264969938775,
+          "efficiencyPercent": 93.92667370419954,
+          "efficiencyValid": true,
+          "ntc0C": 40.5,
+          "ntc1C": 32,
+          "ntcDeltaC": 8.5
+        },
+        "hrtim": "BUCK TIMING idlePhaseOK=1 entryMax=3776 publishMax=6912 publishDeadline=16080 faultEntry=0 faultElapsed=0 faultHandoff=0"
+      }
+    },
+    {
+      "points": 14000,
+      "sample_rate": 1000000000.0,
+      "duration_s": 1.4e-05,
+      "vdiv_v": 2.48,
+      "offset_v": -6.0,
+      "min_v": -1.8367999999999993,
+      "max_v": 13.1424,
+      "pp_v": 14.979199999999999,
+      "low_plateau_v": 0.047999999999999154,
+      "high_plateau_v": 12.943999999999999,
+      "overshoot_v": 0.19840000000000124,
+      "undershoot_v": 1.8847999999999985,
+      "min_code": -79,
+      "max_code": 72,
+      "rise50_times_s": [
+        3.55e-07,
+        7.019e-06,
+        1.3683e-05
+      ],
+      "fall50_times_s": [
+        1.9235714285714285e-06,
+        8.588142857142856e-06
+      ],
+      "period_s": [
+        6.664e-06,
+        6.664e-06
+      ],
+      "high_width_s": [
+        1.5685714285714288e-06,
+        1.5691428571428568e-06
+      ],
+      "rise10_90_s": [
+        1.715e-07,
+        1.75e-07,
+        1.745e-07
+      ],
+      "fall90_10_s": [
+        1.775e-08,
+        1.7800000000001092e-08
+      ],
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI manualStart=1 ready=0 ctrl=1 sync=0 load=1 Vfb=35988mV duty=71.9% cmp=13362 OEN=00C light=0",
+        "telemetry": {
+          "vinV": 48.16,
+          "voutV": 35.98,
+          "iinMa": 1426,
+          "ioutMa": 1799,
+          "inputPowerW": 68.97206481069436,
+          "outputPowerW": 64.82772359480684,
+          "efficiencyPercent": 93.99127570377604,
+          "efficiencyValid": true,
+          "ntc0C": 40.5,
+          "ntc1C": 32,
+          "ntcDeltaC": 8.5
+        },
+        "hrtim": "BUCK TIMING idlePhaseOK=1 entryMax=3776 publishMax=6912 publishDeadline=16080 faultEntry=0 faultElapsed=0 faultHandoff=0"
+      }
+    },
+    {
+      "points": 14000,
+      "sample_rate": 1000000000.0,
+      "duration_s": 1.4e-05,
+      "vdiv_v": 2.48,
+      "offset_v": -6.0,
+      "min_v": -1.8367999999999993,
+      "max_v": 13.1424,
+      "pp_v": 14.979199999999999,
+      "low_plateau_v": 0.047999999999999154,
+      "high_plateau_v": 12.943999999999999,
+      "overshoot_v": 0.19840000000000124,
+      "undershoot_v": 1.8847999999999985,
+      "min_code": -79,
+      "max_code": 72,
+      "rise50_times_s": [
+        3.55e-07,
+        7.022e-06,
+        1.3685e-05
+      ],
+      "fall50_times_s": [
+        1.9257142857142856e-06,
+        8.59042857142857e-06
+      ],
+      "period_s": [
+        6.667e-06,
+        6.663e-06
+      ],
+      "high_width_s": [
+        1.5707142857142858e-06,
+        1.5684285714285706e-06
+      ],
+      "rise10_90_s": [
+        1.7533333333333332e-07,
+        1.735e-07,
+        1.725e-07
+      ],
+      "fall90_10_s": [
+        1.7466666666666697e-08,
+        1.756410256410345e-08
+      ],
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI manualStart=1 ready=0 ctrl=1 sync=0 load=1 Vfb=35988mV duty=71.9% cmp=13362 OEN=00C light=0",
+        "telemetry": {
+          "vinV": 48.16,
+          "voutV": 35.98,
+          "iinMa": 1426,
+          "ioutMa": 1799,
+          "inputPowerW": 68.97206481069436,
+          "outputPowerW": 64.82772359480684,
+          "efficiencyPercent": 93.99127570377604,
+          "efficiencyValid": true,
+          "ntc0C": 40.5,
+          "ntc1C": 32,
+          "ntcDeltaC": 8.5
+        },
+        "hrtim": "BUCK TIMING idlePhaseOK=1 entryMax=3776 publishMax=6912 publishDeadline=16080 faultEntry=0 faultElapsed=0 faultHandoff=0"
+      }
+    }
+  ],
+  "capture_settings": {
+    "C2:CPL?": "C2:CPL D1M",
+    "C2:VDIV?": "C2:VDIV 2.48E+00V",
+    "C2:OFST?": "C2:OFST -6.00E+00V",
+    "TDIV?": "TDIV 1.00E-06S",
+    "TRMD?": "TRMD AUTO",
+    "WFSU?": "WFSU SP,0,NP,0,FP,0",
+    "C2:TRLV?": "C2:TRLV 6.00E+00V",
+    "BWL?": "BWL C1,ON,C2,OFF",
+    "C2:ATTN?": "C2:ATTN 10",
+    "SARA?": "SARA 1.00E+09Sa/s",
+    "C2:TRA?": "C2:TRA ON",
+    "TRSE?": "TRSE EDGE,SR,C2,HT,OFF"
+  },
+  "end": {
+    "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI manualStart=1 ready=0 ctrl=1 sync=0 load=1 Vfb=35988mV duty=71.9% cmp=13362 OEN=00C light=0",
+    "telemetry": {
+      "vinV": 48.16,
+      "voutV": 35.98,
+      "iinMa": 1426,
+      "ioutMa": 1799,
+      "inputPowerW": 68.97206481069436,
+      "outputPowerW": 64.82772359480684,
+      "efficiencyPercent": 93.99127570377604,
+      "efficiencyValid": true,
+      "ntc0C": 40.5,
+      "ntc1C": 32,
+      "ntcDeltaC": 8.5
+    },
+    "hrtim": "BUCK TIMING idlePhaseOK=1 entryMax=3776 publishMax=6912 publishDeadline=16080 faultEntry=0 faultElapsed=0 faultHandoff=0"
+  },
+  "restored": {
+    "C2:CPL?": "C2:CPL A1M",
+    "C2:VDIV?": "C2:VDIV 2.84E+00V",
+    "C2:OFST?": "C2:OFST -1.48E+00V",
+    "TDIV?": "TDIV 5.00E-08S",
+    "TRMD?": "TRMD AUTO",
+    "WFSU?": "WFSU SP,0,NP,0,FP,0",
+    "C2:TRLV?": "C2:TRLV 2.60E+00V",
+    "BWL?": "BWL C1,ON,C2,OFF",
+    "C2:ATTN?": "C2:ATTN 10"
+  }
+}

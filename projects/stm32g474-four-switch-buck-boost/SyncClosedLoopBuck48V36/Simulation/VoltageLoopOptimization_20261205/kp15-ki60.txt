@@ -1,0 +1,15 @@
+case=10 Vin=48.1 R=10 L=15uH C=901uF skew=0 V=35.993 Vpk=36.573 Ipk=8.166 idealAdcPk=5.584 minSync=0.999 armV=35.458 ms=3960.4 preStep=36.009 steadyV=35.997..36.010 dropUs=0 duty=766 fault=0 light=0 skips=0 shape=1 meanRefreshI=2.565
+  refresh pulses=302569 armed=1 armCount=1 disarmCount=0 prechargePulses=502 shift=40 shiftMax=40
+DISTURBANCE case=10 Vmin=35.989 Vmax=36.573 meanAbs=0.0194 err100ms=0.1008 err300ms=0.0065 lastOutside50mV=142.7ms fault=0 Imin=0.999 adcPk=5.584 finalV=35.993
+case=11 Vin=48.1 R=10 L=15uH C=901uF skew=0 V=35.999 Vpk=36.014 Ipk=8.166 idealAdcPk=5.584 minSync=0.999 armV=35.458 ms=3960.4 preStep=36.009 steadyV=35.997..36.010 dropUs=0 duty=807 fault=0 light=0 skips=0 shape=1 meanRefreshI=2.565
+  refresh pulses=302569 armed=1 armCount=1 disarmCount=0 prechargePulses=502 shift=40 shiftMax=40
+DISTURBANCE case=11 Vmin=35.439 Vmax=36.011 meanAbs=0.0218 err100ms=0.1145 err300ms=0.0252 lastOutside50mV=209.5ms fault=0 Imin=0.999 adcPk=5.584 finalV=35.999
+case=12 Vin=48.1 R=10 L=15uH C=901uF skew=0 V=35.996 Vpk=36.573 Ipk=8.166 idealAdcPk=5.584 minSync=0.999 armV=35.458 ms=3960.4 preStep=36.009 steadyV=35.997..36.010 dropUs=0 duty=784 fault=0 light=0 skips=0 shape=1 meanRefreshI=2.565
+  refresh pulses=302569 armed=1 armCount=1 disarmCount=0 prechargePulses=502 shift=40 shiftMax=40
+DISTURBANCE case=12 Vmin=35.462 Vmax=36.573 meanAbs=0.0316 err100ms=0.1008 err300ms=0.1954 lastOutside50mV=403.6ms fault=0 Imin=0.999 adcPk=5.584 finalV=35.996
+case=10 Vin=47.5 R=10 L=15uH C=450uF skew=-512 V=35.994 Vpk=36.593 Ipk=7.259 idealAdcPk=4.709 minSync=1.025 armV=35.401 ms=4198.9 preStep=36.011 steadyV=35.998..36.013 dropUs=0 duty=779 fault=0 light=0 skips=0 shape=1 meanRefreshI=2.102
+  refresh pulses=290644 armed=1 armCount=1 disarmCount=0 prechargePulses=503 shift=40 shiftMax=40
+DISTURBANCE case=10 Vmin=35.991 Vmax=36.592 meanAbs=0.0200 err100ms=0.1196 err300ms=0.0135 lastOutside50mV=167.7ms fault=0 Imin=1.025 adcPk=4.709 finalV=35.994
+case=11 Vin=48.5 R=10 L=22uH C=901uF skew=512 V=36.003 Vpk=36.013 Ipk=7.052 idealAdcPk=5.274 minSync=1.732 armV=35.469 ms=3993.0 preStep=36.007 steadyV=35.989..36.013 dropUs=0 duty=793 fault=0 light=0 skips=0 shape=1 meanRefreshI=3.242
+  refresh pulses=300939 armed=1 armCount=1 disarmCount=0 prechargePulses=503 shift=40 shiftMax=40
+DISTURBANCE case=11 Vmin=35.443 Vmax=36.012 meanAbs=0.0184 err100ms=0.1111 err300ms=0.0097 lastOutside50mV=160.8ms fault=0 Imin=1.732 adcPk=5.274 finalV=36.003

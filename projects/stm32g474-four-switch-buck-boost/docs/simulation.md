@@ -1,5 +1,7 @@
 # 算法仿真与复现
 
+近期独立混合模式的 MATLAB 开关模型与相位/占空比检查见 [混合模式仿真](mixed-mode-20261205.md#开关模型与验证)。以下为历史双环v7仿真。
+
 离线模型以48→36 V、10 Ω、15 µH、901 µF为标称工况。模型结果与实物带载记录分开保存；最终报告中的`hardwareValidated=false`、`firmwareFlashed=false`表示**当时离线仿真阶段的范围**，不否认后来v7已烧录，也不因后来短时运行就改成全面硬件验证通过。
 
 ![仿真控制链](../CleanBuck36/Simulation/Results/input-cascade/cascade-control-path.png)

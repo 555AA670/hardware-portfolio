@@ -1,0 +1,330 @@
+{
+  "original": {
+    "C2:CPL?": "C2:CPL A1M",
+    "C2:VDIV?": "C2:VDIV 5.00E+00V",
+    "C2:OFST?": "C2:OFST -2.60E+00V",
+    "TDIV?": "TDIV 5.00E-06S",
+    "TRMD?": "TRMD AUTO",
+    "WFSU?": "WFSU SP,0,NP,0,FP,0",
+    "C2:TRLV?": "C2:TRLV 5.02E-01V",
+    "C2:ATTN?": "C2:ATTN 10",
+    "BWL?": "BWL C1,ON,C2,OFF",
+    "SARA?": "SARA 1.00E+09Sa/s"
+  },
+  "initial_board": {
+    "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN manualStart=1 ready=0 ctrl=1 sync=1 load=1 Vfb=35999mV duty=88.0% cmp=16281 OEN=00F light=0",
+    "hrtim": "BUCKMODE MIXED Q1=88.0% Q2=COMP Q3=COMP Q4=17.7% boostTail=1 Q4max=18% cmpA=8072 cmpB=16281 refRamp=36000mV entryLoss=1675mV handoffs=1 pwmMaxCycles=423 gapMaxCycles=1271 reason=0",
+    "telemetry": {
+      "vinV": 35.86,
+      "voutV": 35.99,
+      "iinMa": 3783,
+      "ioutMa": 3573,
+      "inputPowerW": 135.57510960151308,
+      "outputPowerW": 128.585658680968,
+      "efficiencyPercent": 94.8445913552357,
+      "efficiencyValid": true,
+      "ntc0C": 34.3,
+      "ntc1C": 39.8,
+      "ntcDeltaC": 5.5
+    },
+    "deviceRunning": true,
+    "deviceFault": false
+  },
+  "frames": [
+    {
+      "bandwidth": "full",
+      "frame": 1,
+      "settings": {
+        "C2:CPL?": "C2:CPL A1M",
+        "C2:VDIV?": "C2:VDIV 5.00E-01V",
+        "C2:OFST?": "C2:OFST 0.00E+00V",
+        "TDIV?": "TDIV 5.00E-06S",
+        "SARA?": "SARA 1.00E+09Sa/s",
+        "TRMD?": "TRMD STOP",
+        "C2:ATTN?": "C2:ATTN 10",
+        "BWL?": "BWL C1,ON,C2,OFF"
+      },
+      "points": 70000,
+      "duration_s": 7e-05,
+      "min_v": 0.2,
+      "max_v": 2.18,
+      "pp_v": 1.9800000000000002,
+      "central_1_99_v": 0.11999999999999988,
+      "ac_rms_v": 0.03524141665479316,
+      "mean_v": 1.1126548571428572,
+      "fft_peak_hz": 142857.14285714284,
+      "code_min": 10,
+      "code_max": 109,
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN manualStart=1 ready=0 ctrl=1 sync=1 load=1 Vfb=36016mV duty=88.0% cmp=16281 OEN=00F light=0",
+        "hrtim": "BUCKMODE MIXED Q1=88.0% Q2=COMP Q3=COMP Q4=17.7% boostTail=1 Q4max=18% cmpA=8077 cmpB=16281 refRamp=36000mV entryLoss=1675mV handoffs=1 pwmMaxCycles=423 gapMaxCycles=1280 reason=0",
+        "telemetry": {
+          "vinV": 35.88,
+          "voutV": 36.01,
+          "iinMa": 3792,
+          "ioutMa": 3581,
+          "inputPowerW": 135.92351549108355,
+          "outputPowerW": 128.8930123235891,
+          "efficiencyPercent": 94.82760349296906,
+          "efficiencyValid": true,
+          "ntc0C": 35.1,
+          "ntc1C": 40.9,
+          "ntcDeltaC": 5.800003
+        },
+        "deviceRunning": true,
+        "deviceFault": false
+      }
+    },
+    {
+      "bandwidth": "full",
+      "frame": 2,
+      "settings": {
+        "C2:CPL?": "C2:CPL A1M",
+        "C2:VDIV?": "C2:VDIV 5.00E-01V",
+        "C2:OFST?": "C2:OFST 0.00E+00V",
+        "TDIV?": "TDIV 5.00E-06S",
+        "SARA?": "SARA 1.00E+09Sa/s",
+        "TRMD?": "TRMD STOP",
+        "C2:ATTN?": "C2:ATTN 10",
+        "BWL?": "BWL C1,ON,C2,OFF"
+      },
+      "points": 70000,
+      "duration_s": 7e-05,
+      "min_v": -0.92,
+      "max_v": 1.16,
+      "pp_v": 2.08,
+      "central_1_99_v": 0.12,
+      "ac_rms_v": 0.03705237157410178,
+      "mean_v": 0.006475142857142857,
+      "fft_peak_hz": 1357142.857142857,
+      "code_min": -46,
+      "code_max": 58,
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN manualStart=1 ready=0 ctrl=1 sync=1 load=1 Vfb=35999mV duty=88.0% cmp=16281 OEN=00F light=0",
+        "hrtim": "BUCKMODE MIXED Q1=88.0% Q2=COMP Q3=COMP Q4=17.8% boostTail=1 Q4max=18% cmpA=8080 cmpB=16281 refRamp=36000mV entryLoss=1675mV handoffs=1 pwmMaxCycles=423 gapMaxCycles=1280 reason=0",
+        "telemetry": {
+          "vinV": 35.88,
+          "voutV": 35.99,
+          "iinMa": 3792,
+          "ioutMa": 3581,
+          "inputPowerW": 135.99383582450866,
+          "outputPowerW": 128.88288378623355,
+          "efficiencyPercent": 94.7711217974237,
+          "efficiencyValid": true,
+          "ntc0C": 35.5,
+          "ntc1C": 41.6,
+          "ntcDeltaC": 6.0999985
+        },
+        "deviceRunning": true,
+        "deviceFault": false
+      }
+    },
+    {
+      "bandwidth": "full",
+      "frame": 3,
+      "settings": {
+        "C2:CPL?": "C2:CPL A1M",
+        "C2:VDIV?": "C2:VDIV 5.00E-01V",
+        "C2:OFST?": "C2:OFST 0.00E+00V",
+        "TDIV?": "TDIV 5.00E-06S",
+        "SARA?": "SARA 1.00E+09Sa/s",
+        "TRMD?": "TRMD STOP",
+        "C2:ATTN?": "C2:ATTN 10",
+        "BWL?": "BWL C1,ON,C2,OFF"
+      },
+      "points": 70000,
+      "duration_s": 7e-05,
+      "min_v": -0.9,
+      "max_v": 1.16,
+      "pp_v": 2.06,
+      "central_1_99_v": 0.12,
+      "ac_rms_v": 0.037067220763122244,
+      "mean_v": 0.005901428571428572,
+      "fft_peak_hz": 1200000.0,
+      "code_min": -45,
+      "code_max": 58,
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN manualStart=1 ready=0 ctrl=1 sync=1 load=1 Vfb=35999mV duty=88.0% cmp=16281 OEN=00F light=0",
+        "hrtim": "BUCKMODE MIXED Q1=88.0% Q2=COMP Q3=COMP Q4=17.7% boostTail=1 Q4max=18% cmpA=8076 cmpB=16281 refRamp=36000mV entryLoss=1675mV handoffs=1 pwmMaxCycles=423 gapMaxCycles=1280 reason=0",
+        "telemetry": {
+          "vinV": 35.86,
+          "voutV": 35.99,
+          "iinMa": 3792,
+          "ioutMa": 3581,
+          "inputPowerW": 135.9831737346807,
+          "outputPowerW": 128.8921042211263,
+          "efficiencyPercent": 94.78533312703091,
+          "efficiencyValid": true,
+          "ntc0C": 35.9,
+          "ntc1C": 42.2,
+          "ntcDeltaC": 6.299999
+        },
+        "deviceRunning": true,
+        "deviceFault": false
+      }
+    },
+    {
+      "bandwidth": "20MHz",
+      "frame": 1,
+      "settings": {
+        "C2:CPL?": "C2:CPL A1M",
+        "C2:VDIV?": "C2:VDIV 1.00E-01V",
+        "C2:OFST?": "C2:OFST 0.00E+00V",
+        "TDIV?": "TDIV 5.00E-06S",
+        "SARA?": "SARA 1.00E+09Sa/s",
+        "TRMD?": "TRMD STOP",
+        "C2:ATTN?": "C2:ATTN 10",
+        "BWL?": "BWL C1,ON,C2,ON"
+      },
+      "points": 70000,
+      "duration_s": 7e-05,
+      "min_v": -0.24400000000000002,
+      "max_v": 0.08800000000000001,
+      "pp_v": 0.332,
+      "central_1_99_v": 0.116,
+      "ac_rms_v": 0.01964360473041794,
+      "mean_v": 0.011139771428571428,
+      "fft_peak_hz": 1200000.0,
+      "code_min": -61,
+      "code_max": 22,
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN manualStart=1 ready=0 ctrl=1 sync=1 load=1 Vfb=35999mV duty=88.0% cmp=16281 OEN=00F light=0",
+        "hrtim": "BUCKMODE MIXED Q1=88.0% Q2=COMP Q3=COMP Q4=17.8% boostTail=1 Q4max=18% cmpA=8080 cmpB=16281 refRamp=36000mV entryLoss=1675mV handoffs=1 pwmMaxCycles=423 gapMaxCycles=1280 reason=0",
+        "telemetry": {
+          "vinV": 35.86,
+          "voutV": 35.99,
+          "iinMa": 3792,
+          "ioutMa": 3581,
+          "inputPowerW": 135.98203747026034,
+          "outputPowerW": 128.96711172300144,
+          "efficiencyPercent": 94.84128501252006,
+          "efficiencyValid": true,
+          "ntc0C": 36.3,
+          "ntc1C": 42.8,
+          "ntcDeltaC": 6.5
+        },
+        "deviceRunning": true,
+        "deviceFault": false
+      }
+    },
+    {
+      "bandwidth": "20MHz",
+      "frame": 2,
+      "settings": {
+        "C2:CPL?": "C2:CPL A1M",
+        "C2:VDIV?": "C2:VDIV 1.00E-01V",
+        "C2:OFST?": "C2:OFST 0.00E+00V",
+        "TDIV?": "TDIV 5.00E-06S",
+        "SARA?": "SARA 1.00E+09Sa/s",
+        "TRMD?": "TRMD STOP",
+        "C2:ATTN?": "C2:ATTN 10",
+        "BWL?": "BWL C1,ON,C2,ON"
+      },
+      "points": 70000,
+      "duration_s": 7e-05,
+      "min_v": -0.248,
+      "max_v": 0.08800000000000001,
+      "pp_v": 0.336,
+      "central_1_99_v": 0.116,
+      "ac_rms_v": 0.019696372564904183,
+      "mean_v": 0.010885885714285715,
+      "fft_peak_hz": 1200000.0,
+      "code_min": -62,
+      "code_max": 22,
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN manualStart=1 ready=0 ctrl=1 sync=1 load=1 Vfb=35983mV duty=88.0% cmp=16281 OEN=00F light=0",
+        "hrtim": "BUCKMODE MIXED Q1=88.0% Q2=COMP Q3=COMP Q4=17.7% boostTail=1 Q4max=18% cmpA=8077 cmpB=16281 refRamp=36000mV entryLoss=1675mV handoffs=1 pwmMaxCycles=423 gapMaxCycles=1280 reason=0",
+        "telemetry": {
+          "vinV": 35.86,
+          "voutV": 35.98,
+          "iinMa": 3792,
+          "ioutMa": 3581,
+          "inputPowerW": 135.91450432785592,
+          "outputPowerW": 128.89678033871965,
+          "efficiencyPercent": 94.83666292730027,
+          "efficiencyValid": true,
+          "ntc0C": 36.6,
+          "ntc1C": 43,
+          "ntcDeltaC": 6.4000015
+        },
+        "deviceRunning": true,
+        "deviceFault": false
+      }
+    },
+    {
+      "bandwidth": "20MHz",
+      "frame": 3,
+      "settings": {
+        "C2:CPL?": "C2:CPL A1M",
+        "C2:VDIV?": "C2:VDIV 1.00E-01V",
+        "C2:OFST?": "C2:OFST 0.00E+00V",
+        "TDIV?": "TDIV 5.00E-06S",
+        "SARA?": "SARA 1.00E+09Sa/s",
+        "TRMD?": "TRMD STOP",
+        "C2:ATTN?": "C2:ATTN 10",
+        "BWL?": "BWL C1,ON,C2,ON"
+      },
+      "points": 70000,
+      "duration_s": 7e-05,
+      "min_v": -0.24400000000000002,
+      "max_v": 0.08800000000000001,
+      "pp_v": 0.332,
+      "central_1_99_v": 0.112,
+      "ac_rms_v": 0.019565072650944457,
+      "mean_v": 0.00997514285714286,
+      "fft_peak_hz": 1357142.857142857,
+      "code_min": -61,
+      "code_max": 22,
+      "board": {
+        "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN manualStart=1 ready=0 ctrl=1 sync=1 load=1 Vfb=35999mV duty=88.0% cmp=16281 OEN=00F light=0",
+        "hrtim": "BUCKMODE MIXED Q1=88.0% Q2=COMP Q3=COMP Q4=17.8% boostTail=1 Q4max=18% cmpA=8079 cmpB=16281 refRamp=36000mV entryLoss=1675mV handoffs=1 pwmMaxCycles=423 gapMaxCycles=1280 reason=0",
+        "telemetry": {
+          "vinV": 35.88,
+          "voutV": 35.99,
+          "iinMa": 3783,
+          "ioutMa": 3581,
+          "inputPowerW": 135.88861328344908,
+          "outputPowerW": 128.9327999216906,
+          "efficiencyPercent": 94.88123898413076,
+          "efficiencyValid": true,
+          "ntc0C": 36.8,
+          "ntc1C": 43.3,
+          "ntcDeltaC": 6.5
+        },
+        "deviceRunning": true,
+        "deviceFault": false
+      }
+    }
+  ],
+  "restored": {
+    "C2:CPL?": "C2:CPL A1M",
+    "C2:VDIV?": "C2:VDIV 5.00E+00V",
+    "C2:OFST?": "C2:OFST -2.60E+00V",
+    "TDIV?": "TDIV 5.00E-06S",
+    "TRMD?": "TRMD AUTO",
+    "WFSU?": "WFSU SP,0,NP,0,FP,0",
+    "C2:TRLV?": "C2:TRLV 5.02E-01V",
+    "C2:ATTN?": "C2:ATTN 10",
+    "BWL?": "BWL C1,ON,C2,OFF",
+    "SARA?": "SARA 1.00E+09Sa/s"
+  },
+  "final_board": {
+    "buck": "BUCK run=1 stage=4 ref=36000mV skip=0 fault=0 fcode=0 startUsed=1 testDone=0 fw=MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN manualStart=1 ready=0 ctrl=1 sync=1 load=1 Vfb=35999mV duty=88.0% cmp=16281 OEN=00F light=0",
+    "hrtim": "BUCKMODE MIXED Q1=88.0% Q2=COMP Q3=COMP Q4=17.8% boostTail=1 Q4max=18% cmpA=8084 cmpB=16281 refRamp=36000mV entryLoss=1675mV handoffs=1 pwmMaxCycles=423 gapMaxCycles=1280 reason=0",
+    "telemetry": {
+      "vinV": 35.86,
+      "voutV": 35.99,
+      "iinMa": 3792,
+      "ioutMa": 3581,
+      "inputPowerW": 135.98820632001667,
+      "outputPowerW": 128.95750004448402,
+      "efficiencyPercent": 94.82991469202298,
+      "efficiencyValid": true,
+      "ntc0C": 37.2,
+      "ntc1C": 43.8,
+      "ntcDeltaC": 6.5999985
+    },
+    "deviceRunning": true,
+    "deviceFault": false
+  }
+}

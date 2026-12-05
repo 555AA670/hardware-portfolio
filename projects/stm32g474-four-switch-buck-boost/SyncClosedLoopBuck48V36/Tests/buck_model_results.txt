@@ -1,0 +1,6 @@
+case=0 Vin=48.0 R=20 L=15uH C=901uF skew=0 V=35.991 Vpk=35.997 Ipk=4.079 idealAdcPk=2.816 minSync=0.000 armV=0.000 ms=0.0 preStep=35.995 steadyV=35.949..35.996 dropUs=0 duty=740 fault=0
+case=0 Vin=48.0 R=10 L=15uH C=901uF skew=0 V=35.990 Vpk=36.028 Ipk=8.832 idealAdcPk=7.514 minSync=0.816 armV=33.017 ms=966.6 preStep=35.994 steadyV=35.990..35.995 dropUs=0 duty=729 fault=0
+case=0 Vin=48.5 R=10 L=15uH C=450uF skew=512 V=35.962 Vpk=36.008 Ipk=8.018 idealAdcPk=6.691 minSync=0.765 armV=33.018 ms=843.3 preStep=35.969 steadyV=35.962..35.972 dropUs=0 duty=721 fault=0
+case=0 Vin=47.5 R=10 L=22uH C=901uF skew=-512 V=35.957 Vpk=35.993 Ipk=7.541 idealAdcPk=6.651 minSync=1.694 armV=33.070 ms=1072.6 preStep=35.959 steadyV=35.957..35.961 dropUs=0 duty=736 fault=0
+case=1 Vin=48.0 R=100000 L=15uH C=901uF skew=0 V=39.000 Vpk=39.000 Ipk=1.224 idealAdcPk=0.207 minSync=0.000 armV=0.000 ms=0.0 preStep=0.000 steadyV=99.000..0.000 dropUs=0 duty=250 fault=3
+case=2 Vin=48.0 R=10 L=15uH C=450uF skew=0 V=36.106 Vpk=36.106 Ipk=7.935 idealAdcPk=6.621 minSync=0.793 armV=33.018 ms=965.1 preStep=35.994 steadyV=35.987..35.997 dropUs=15 duty=729 fault=17

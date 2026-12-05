@@ -1,0 +1,38 @@
+[
+  {
+    "artifact": "buck48-36-v14.hex",
+    "firmware_id": "SYNC-CLOSEDBUCK48V36-20261205-v14-FINEPI",
+    "sha256": "65A7560ED5CB1D461E1C7AC4E5F1752E4C223B0A72CC76752DDA454B7FE296A4",
+    "build_manifest_hash_match": true
+  },
+  {
+    "artifact": "boost30-36-50k-v1.hex",
+    "firmware_id": "SYNC-CLOSEDBOOST30V36-50K-v1",
+    "sha256": "E5836743564813E7BC9BCFB124E61A14CA42881447342010291B3B29EAEE3E72",
+    "build_manifest_hash_match": true
+  },
+  {
+    "artifact": "mixed16-20ohm-v2.hex",
+    "firmware_id": "MIXED16V16-BIAS-20261205-v2-HEADROOM",
+    "sha256": "D9B8F3D125E1F0A855976F919FAFBFE5F72008716E9FA8C79234A435A8660E54",
+    "build_manifest_hash_match": true
+  },
+  {
+    "artifact": "mixed36-20ohm-v1.hex",
+    "firmware_id": "MIXED36V36-BIAS-20261205-v1",
+    "sha256": "A28F2FF9B1B73719F9A2CBF3B0581A8F3FC5DA16D0BF1429C801FDFD1C1BD92B",
+    "build_manifest_hash_match": true
+  },
+  {
+    "artifact": "mixed36-10ohm-v1.hex",
+    "firmware_id": "MIXED36V36-BIAS-10OHM-20261205-v1",
+    "sha256": "C8785DA2DDB5AC7AE9F0C3E73A46E6A69F82CF7511CFF10950CDA7B5F632DDE0",
+    "build_manifest_hash_match": true
+  },
+  {
+    "artifact": "mixed36-10ohm-v2-diagnostic.hex",
+    "firmware_id": "MIXED36V36-BIAS-10OHM-20261205-v2-VINRUN",
+    "sha256": "C82183DED4E92E91C4F783286D6255234B22A700D64A9C25BBAD589BFC888C41",
+    "build_manifest_hash_match": true
+  }
+]

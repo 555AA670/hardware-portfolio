@@ -1,0 +1,9 @@
+case=0 load=10ohm Vin=29.79 scale=0.973 L=15uH C=901uF V=35.998 peakV=36.029 ILpeak=7.972 idealAdcPeak=6.130 minSyncIL=2.449 sync=1 loop=1 armV=35.438 fault=0 VbeforeStep=35.994 stepPeak=35.998 stopUs=0 duty=249
+case=0 load=10ohm Vin=29.50 scale=0.973 L=15uH C=901uF V=35.979 peakV=36.011 ILpeak=7.894 idealAdcPeak=6.069 minSyncIL=2.403 sync=1 loop=1 armV=35.085 fault=0 VbeforeStep=35.975 stepPeak=35.979 stopUs=0 duty=256
+case=0 load=10ohm Vin=30.50 scale=1.000 L=15uH C=901uF V=36.033 peakV=37.511 ILpeak=8.394 idealAdcPeak=6.454 minSyncIL=2.480 sync=1 loop=1 armV=37.332 fault=0 VbeforeStep=36.029 stepPeak=36.033 stopUs=0 duty=210
+case=0 load=10ohm Vin=30.00 scale=1.000 L=15uH C=901uF V=36.028 peakV=36.902 ILpeak=8.255 idealAdcPeak=6.347 minSyncIL=2.395 sync=1 loop=1 armV=36.706 fault=0 VbeforeStep=36.024 stepPeak=36.028 stopUs=0 duty=223
+case=0 load=10ohm Vin=30.00 scale=1.000 L=22uH C=901uF V=36.028 peakV=36.906 ILpeak=7.438 idealAdcPeak=5.889 minSyncIL=3.222 sync=1 loop=1 armV=36.707 fault=0 VbeforeStep=36.025 stepPeak=36.028 stopUs=0 duty=223
+case=1 load=10ohm Vin=30.00 scale=1.000 L=15uH C=901uF V=34.842 peakV=39.000 ILpeak=2.083 idealAdcPeak=0.199 minSyncIL=0.000 sync=0 loop=0 armV=0.000 fault=3 VbeforeStep=35.309 stepPeak=35.309 stopUs=0 duty=252
+case=2 load=10ohm Vin=30.50 scale=1.000 L=15uH C=901uF V=35.620 peakV=37.511 ILpeak=8.394 idealAdcPeak=6.454 minSyncIL=2.480 sync=1 loop=0 armV=37.332 fault=17 VbeforeStep=36.029 stepPeak=36.098 stopUs=15 duty=210
+case=2 load=10ohm Vin=30.50 scale=1.000 L=15uH C=450uF V=35.212 peakV=37.539 ILpeak=7.994 idealAdcPeak=5.685 minSyncIL=2.461 sync=1 loop=0 armV=37.328 fault=17 VbeforeStep=36.026 stepPeak=36.163 stopUs=15 duty=210
+case=3 load=10ohm Vin=29.79 scale=0.973 L=15uH C=901uF V=0.000 peakV=36.030 ILpeak=7.972 idealAdcPeak=6.130 minSyncIL=2.449 sync=1 loop=0 armV=35.438 fault=17 VbeforeStep=35.994 stepPeak=36.028 stopUs=15 duty=249

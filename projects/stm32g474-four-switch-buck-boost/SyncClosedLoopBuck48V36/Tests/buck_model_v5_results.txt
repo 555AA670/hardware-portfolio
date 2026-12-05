@@ -1,0 +1,13 @@
+PWM ceiling phase sweep passed
+NTC display single-sample spikes rejected and persistent change followed
+case=0 Vin=48.0 R=20 L=15uH C=901uF skew=0 V=35.987 Vpk=35.988 Ipk=3.967 idealAdcPk=2.556 minSync=0.000 armV=0.000 ms=0.0 preStep=35.956 steadyV=35.955..35.957 dropUs=0 duty=723 fault=0 light=0 skips=0
+case=0 Vin=48.0 R=10 L=15uH C=901uF skew=0 V=35.965 Vpk=35.998 Ipk=9.214 idealAdcPk=6.624 minSync=0.266 armV=33.046 ms=1033.7 preStep=35.965 steadyV=35.961..35.965 dropUs=0 duty=732 fault=0 light=0 skips=0
+case=0 Vin=48.5 R=10 L=15uH C=450uF skew=512 V=35.994 Vpk=36.032 Ipk=8.410 idealAdcPk=5.801 minSync=0.176 armV=33.049 ms=913.8 preStep=35.995 steadyV=35.987..35.995 dropUs=0 duty=725 fault=0 light=0 skips=0
+case=0 Vin=47.5 R=10 L=22uH C=901uF skew=-512 V=35.978 Vpk=36.013 Ipk=7.784 idealAdcPk=6.036 minSync=1.237 armV=33.034 ms=1143.8 preStep=35.979 steadyV=35.976..35.979 dropUs=0 duty=740 fault=0 light=0 skips=0
+case=1 Vin=48.0 R=100000 L=15uH C=901uF skew=0 V=36.052 Vpk=36.065 Ipk=1.487 idealAdcPk=0.499 minSync=0.000 armV=0.000 ms=0.0 preStep=36.044 steadyV=35.941..36.065 dropUs=0 duty=0 fault=0 light=2 skips=28
+case=1 Vin=48.5 R=100000 L=15uH C=450uF skew=512 V=35.966 Vpk=36.071 Ipk=1.304 idealAdcPk=0.521 minSync=0.000 armV=0.000 ms=0.0 preStep=36.055 steadyV=35.941..36.071 dropUs=0 duty=0 fault=0 light=2 skips=52
+case=1 Vin=47.5 R=100000 L=22uH C=901uF skew=-512 V=36.014 Vpk=36.063 Ipk=1.235 idealAdcPk=0.394 minSync=0.000 armV=0.000 ms=0.0 preStep=36.010 steadyV=35.941..36.063 dropUs=0 duty=0 fault=0 light=2 skips=28
+case=5 Vin=48.0 R=360 L=15uH C=901uF skew=0 V=36.046 Vpk=36.063 Ipk=1.594 idealAdcPk=0.499 minSync=0.000 armV=0.000 ms=0.0 preStep=36.009 steadyV=35.938..36.062 dropUs=0 duty=240 fault=0 light=1 skips=3516
+case=4 Vin=48.0 R=20 L=15uH C=450uF skew=0 V=35.962 Vpk=36.069 Ipk=3.963 idealAdcPk=2.547 minSync=0.000 armV=0.000 ms=0.0 preStep=35.957 steadyV=35.955..35.959 dropUs=0 duty=0 fault=0 light=2 skips=4
+case=2 Vin=48.0 R=10 L=15uH C=450uF skew=0 V=36.013 Vpk=36.013 Ipk=8.322 idealAdcPk=5.740 minSync=0.222 armV=33.045 ms=1034.7 preStep=35.968 steadyV=35.960..35.968 dropUs=7 duty=732 fault=17 light=0 skips=0
+case=3 Vin=48.1 R=20 L=15uH C=901uF skew=0 V=35.902 Vpk=35.925 Ipk=3.876 idealAdcPk=2.385 minSync=0.000 armV=0.000 ms=0.0 preStep=35.872 steadyV=35.808..35.894 dropUs=0 duty=803 fault=0 light=0 skips=0

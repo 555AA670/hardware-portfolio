@@ -1,0 +1,9 @@
+PWM ceiling phase sweep passed
+NTC display single-sample spikes rejected and persistent change followed
+case=0 Vin=48.0 R=20 L=15uH C=901uF skew=0 V=35.966 Vpk=35.970 Ipk=3.970 idealAdcPk=2.685 minSync=0.000 armV=0.000 ms=0.0 preStep=35.969 steadyV=35.966..35.970 dropUs=0 duty=746 fault=0
+case=0 Vin=48.0 R=10 L=15uH C=901uF skew=0 V=35.998 Vpk=36.033 Ipk=8.715 idealAdcPk=7.382 minSync=0.866 armV=33.036 ms=1034.2 preStep=36.001 steadyV=35.998..36.002 dropUs=0 duty=733 fault=0
+case=0 Vin=48.5 R=10 L=15uH C=450uF skew=512 V=35.976 Vpk=36.023 Ipk=7.901 idealAdcPk=6.559 minSync=0.820 armV=33.043 ms=913.0 preStep=35.983 steadyV=35.976..35.985 dropUs=0 duty=725 fault=0
+case=0 Vin=47.5 R=10 L=22uH C=901uF skew=-512 V=35.966 Vpk=36.004 Ipk=7.450 idealAdcPk=6.550 minSync=1.627 armV=33.022 ms=1142.0 preStep=35.968 steadyV=35.966..35.969 dropUs=0 duty=740 fault=0
+case=1 Vin=48.0 R=100000 L=15uH C=901uF skew=0 V=39.000 Vpk=39.000 Ipk=1.224 idealAdcPk=0.207 minSync=0.000 armV=0.000 ms=0.0 preStep=0.000 steadyV=99.000..0.000 dropUs=0 duty=250 fault=3
+case=2 Vin=48.0 R=10 L=15uH C=450uF skew=0 V=36.115 Vpk=36.115 Ipk=7.819 idealAdcPk=6.490 minSync=0.847 armV=33.037 ms=1033.0 preStep=36.002 steadyV=35.996..36.004 dropUs=15 duty=733 fault=17
+case=3 Vin=48.1 R=20 L=15uH C=901uF skew=0 V=35.972 Vpk=36.002 Ipk=3.807 idealAdcPk=2.681 minSync=0.000 armV=0.000 ms=0.0 preStep=35.939 steadyV=35.937..35.940 dropUs=0 duty=804 fault=0

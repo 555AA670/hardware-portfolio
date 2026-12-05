@@ -1,0 +1,42 @@
+PWM ceiling phase sweep passed
+NTC display single-sample spikes rejected and persistent change followed
+case=0 Vin=48.0 R=20 L=15uH C=901uF skew=0 V=35.876 Vpk=35.877 Ipk=3.920 idealAdcPk=2.556 minSync=0.000 armV=0.000 ms=0.0 preStep=35.858 steadyV=35.839..35.858 dropUs=0 duty=742 fault=0 light=0 skips=0 shape=0 meanRefreshI=0.000
+  refresh pulses=0 armed=0 armCount=0 disarmCount=0 prechargePulses=0
+case=0 Vin=48.0 R=10 L=15uH C=901uF skew=0 V=35.965 Vpk=35.998 Ipk=8.690 idealAdcPk=5.945 minSync=0.700 armV=35.408 ms=3472.2 preStep=35.965 steadyV=35.961..35.965 dropUs=0 duty=732 fault=0 light=0 skips=0 shape=1 meanRefreshI=2.816
+  refresh pulses=256965 armed=1 armCount=1 disarmCount=0 prechargePulses=502
+case=0 Vin=48.5 R=10 L=15uH C=450uF skew=512 V=35.994 Vpk=36.032 Ipk=7.910 idealAdcPk=5.134 minSync=0.593 armV=35.386 ms=3323.8 preStep=35.995 steadyV=35.987..35.995 dropUs=0 duty=725 fault=0 light=0 skips=0 shape=1 meanRefreshI=3.215
+  refresh pulses=264387 armed=1 armCount=1 disarmCount=0 prechargePulses=502
+case=0 Vin=47.5 R=10 L=22uH C=901uF skew=-512 V=35.978 Vpk=36.013 Ipk=7.357 idealAdcPk=5.503 minSync=1.624 armV=35.419 ms=3581.7 preStep=35.979 steadyV=35.976..35.979 dropUs=0 duty=740 fault=0 light=0 skips=0 shape=1 meanRefreshI=2.833
+  refresh pulses=251492 armed=1 armCount=1 disarmCount=0 prechargePulses=503
+case=1 Vin=48.0 R=100000 L=15uH C=901uF skew=0 V=36.056 Vpk=36.065 Ipk=1.487 idealAdcPk=0.499 minSync=0.000 armV=0.000 ms=0.0 preStep=36.048 steadyV=35.941..36.065 dropUs=0 duty=0 fault=0 light=2 skips=28 shape=0 meanRefreshI=0.000
+  refresh pulses=0 armed=0 armCount=0 disarmCount=0 prechargePulses=0
+case=1 Vin=48.5 R=100000 L=15uH C=450uF skew=512 V=35.966 Vpk=36.071 Ipk=1.304 idealAdcPk=0.521 minSync=0.000 armV=0.000 ms=0.0 preStep=36.054 steadyV=35.941..36.071 dropUs=0 duty=0 fault=0 light=2 skips=52 shape=0 meanRefreshI=0.000
+  refresh pulses=0 armed=0 armCount=0 disarmCount=0 prechargePulses=0
+case=1 Vin=47.5 R=100000 L=22uH C=901uF skew=-512 V=36.003 Vpk=36.064 Ipk=1.135 idealAdcPk=0.326 minSync=0.000 armV=0.000 ms=0.0 preStep=35.999 steadyV=35.941..36.064 dropUs=0 duty=0 fault=0 light=2 skips=28 shape=0 meanRefreshI=0.000
+  refresh pulses=0 armed=0 armCount=0 disarmCount=0 prechargePulses=0
+case=5 Vin=48.0 R=360 L=15uH C=901uF skew=0 V=36.046 Vpk=36.063 Ipk=1.594 idealAdcPk=0.499 minSync=0.000 armV=0.000 ms=0.0 preStep=36.009 steadyV=35.938..36.062 dropUs=0 duty=240 fault=0 light=1 skips=3516 shape=0 meanRefreshI=0.000
+  refresh pulses=0 armed=0 armCount=0 disarmCount=0 prechargePulses=0
+case=4 Vin=48.0 R=20 L=15uH C=450uF skew=0 V=35.962 Vpk=36.069 Ipk=3.911 idealAdcPk=2.547 minSync=0.000 armV=0.000 ms=0.0 preStep=35.859 steadyV=35.840..35.859 dropUs=0 duty=0 fault=0 light=2 skips=4 shape=0 meanRefreshI=0.000
+  refresh pulses=0 armed=0 armCount=0 disarmCount=0 prechargePulses=0
+case=2 Vin=48.0 R=10 L=15uH C=450uF skew=0 V=36.013 Vpk=36.013 Ipk=7.828 idealAdcPk=5.080 minSync=0.651 armV=35.406 ms=3463.6 preStep=35.968 steadyV=35.960..35.968 dropUs=7 duty=732 fault=17 light=0 skips=0 shape=1 meanRefreshI=2.816
+  refresh pulses=227391 armed=1 armCount=1 disarmCount=0 prechargePulses=502
+case=3 Vin=48.1 R=20 L=15uH C=901uF skew=0 V=35.980 Vpk=36.014 Ipk=3.716 idealAdcPk=2.385 minSync=0.000 armV=0.000 ms=0.0 preStep=35.936 steadyV=35.936..35.936 dropUs=0 duty=823 fault=0 light=0 skips=0 shape=0 meanRefreshI=0.000
+  refresh pulses=0 armed=0 armCount=0 disarmCount=0 prechargePulses=0
+case=6 Vin=48.1 R=10 L=15uH C=901uF skew=0 V=35.984 Vpk=36.014 Ipk=8.113 idealAdcPk=5.548 minSync=0.988 armV=35.486 ms=4163.9 preStep=35.984 steadyV=35.980..35.984 dropUs=0 duty=784 fault=0 light=0 skips=0 shape=0 meanRefreshI=3.235
+  refresh pulses=222374 armed=1 armCount=1 disarmCount=0 prechargePulses=502
+case=3 Vin=48.1 R=10 L=15uH C=901uF skew=0 V=35.921 Vpk=35.942 Ipk=8.113 idealAdcPk=5.548 minSync=1.104 armV=35.486 ms=4163.9 preStep=35.922 steadyV=35.888..35.941 dropUs=0 duty=789 fault=0 light=0 skips=0 shape=1 meanRefreshI=3.089
+  refresh pulses=222374 armed=1 armCount=1 disarmCount=0 prechargePulses=502
+case=3 Vin=47.5 R=10 L=15uH C=450uF skew=-512 V=35.924 Vpk=35.947 Ipk=7.202 idealAdcPk=5.091 minSync=0.527 armV=35.298 ms=4230.1 preStep=35.895 steadyV=35.858..35.918 dropUs=0 duty=806 fault=0 light=0 skips=0 shape=1 meanRefreshI=2.615
+  refresh pulses=219061 armed=1 armCount=1 disarmCount=0 prechargePulses=503
+case=0 Vin=48.0 R=11 L=15uH C=901uF skew=0 V=35.971 Vpk=36.004 Ipk=8.544 idealAdcPk=5.799 minSync=0.523 armV=35.412 ms=3469.9 preStep=35.971 steadyV=35.968..35.971 dropUs=0 duty=732 fault=0 light=0 skips=0 shape=0 meanRefreshI=2.640
+  refresh pulses=257081 armed=1 armCount=1 disarmCount=0 prechargePulses=502
+case=7 Vin=48.0 R=20 L=15uH C=901uF skew=0 V=35.961 Vpk=35.998 Ipk=6.958 idealAdcPk=4.598 minSync=0.700 armV=35.408 ms=8923.6 preStep=35.858 steadyV=35.839..35.858 dropUs=0 duty=732 fault=0 light=0 skips=0 shape=1 meanRefreshI=0.000
+  refresh pulses=354424 armed=1 armCount=1 disarmCount=0 prechargePulses=502
+case=8 Vin=48.0 R=10 L=15uH C=901uF skew=0 V=35.934 Vpk=35.934 Ipk=8.690 idealAdcPk=5.945 minSync=0.000 armV=0.000 ms=0.0 preStep=35.934 steadyV=35.915..35.934 dropUs=0 duty=745 fault=0 light=0 skips=0 shape=0 meanRefreshI=0.000
+  refresh pulses=1 armed=0 armCount=1 disarmCount=1 prechargePulses=0
+case=0 Vin=48.5 R=20 L=22uH C=450uF skew=512 V=35.986 Vpk=36.027 Ipk=3.519 idealAdcPk=2.020 minSync=0.000 armV=0.000 ms=0.0 preStep=35.986 steadyV=35.986..35.986 dropUs=0 duty=761 fault=0 light=0 skips=0 shape=0 meanRefreshI=0.000
+  refresh pulses=0 armed=0 armCount=0 disarmCount=0 prechargePulses=0
+case=0 Vin=47.5 R=20 L=15uH C=450uF skew=-512 V=35.860 Vpk=35.861 Ipk=3.870 idealAdcPk=2.520 minSync=0.000 armV=0.000 ms=0.0 preStep=35.824 steadyV=35.793..35.824 dropUs=0 duty=762 fault=0 light=0 skips=0 shape=0 meanRefreshI=0.000
+  refresh pulses=0 armed=0 armCount=0 disarmCount=0 prechargePulses=0
+case=9 Vin=48.1 R=20 L=15uH C=901uF skew=0 V=35.981 Vpk=36.037 Ipk=6.665 idealAdcPk=4.791 minSync=1.106 armV=35.792 ms=8022.0 preStep=35.936 steadyV=35.936..35.936 dropUs=0 duty=791 fault=0 light=0 skips=0 shape=1 meanRefreshI=0.000
+  refresh pulses=399517 armed=1 armCount=1 disarmCount=0 prechargePulses=502
